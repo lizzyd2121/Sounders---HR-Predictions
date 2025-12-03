@@ -1,0 +1,7 @@
+echo "# Sounders---HR-Predictions" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/lizzyd2121/Sounders---HR-Predictions.git
+git push -u origin main
